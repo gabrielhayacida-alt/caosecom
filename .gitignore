@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables and local secrets
+.env
+.env.local
+.env.*.local
+
+# Local caches and browser profiles
+.npm-cache/
+.chrome-profile/
+.chrome-profile2/
+.edge-profile/
+.git-portable/
+.repo-git/
+.ssh-caos/
+PortableGit.7z.exe
+MinGit.zip
+.mingit/
+/bin/
+/dev/
+/etc/
+/mingw64/
+/tmp/
+/usr/
+
+# Local database files
+postgres-local/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
